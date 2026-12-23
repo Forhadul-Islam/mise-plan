@@ -1,0 +1,17 @@
+/* The only file with raw colours. These become the tokens in packages/ui. */
+:root{
+--bg:#f3f6f5;--sf:#fff;--tx:#12211d;--mu:#53635e;--ln:#d9e2df;--fld:#74857f;
+--pr:#0b6b52;--prh:#085742;--on:#fff;--so:#dff1eb;--st:#0a5a45;
+--fb:#dce9ff;--ft:#1b4694;--kb:#ffe9c7;--kt:#744300;--bb:#eadffc;--bt:#5a3199;
+--wb:#fff4dd;--wt:#5d3b00;--ws:#b36b00;--xb:#fde3e1;--xt:#93231b;
+--g1:#0f7c60;--g2:#0a4f3d;--gt:#fff;--halo:#d3e9e2;--sk:#e4ebe8;--scrim:rgb(10 25 20/.42);
+--page:#e6eeeb;--frame:#12211d;--shadow:0 1px 2px rgb(18 33 29/.05),0 6px 18px rgb(18 33 29/.05);--lift:0 18px 50px rgb(18 33 29/.2);
+--font:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+--r1:10px;--r2:12px;--r3:18px;--r4:24px;--ease:cubic-bezier(.2,.8,.2,1);color-scheme:light}
+[data-theme=dark]{
+--bg:#0e1714;--sf:#17231f;--tx:#ecf3f0;--mu:#a5b5af;--ln:#2a3934;--fld:#6d807a;
+--pr:#5fd3ae;--prh:#7fe0c0;--on:#06281f;--so:#1d3d33;--st:#a4ebd3;
+--fb:#1c3355;--ft:#b5d2ff;--kb:#45300f;--kt:#ffd694;--bb:#38264f;--bt:#dcc4ff;
+--wb:#3a2b10;--wt:#ffe0a3;--ws:#f0a21c;--xb:#4a211f;--xt:#ffbdb7;
+--halo:#1d3d33;--sk:#24332e;--scrim:rgb(0 0 0/.6);--page:#080e0c;--frame:#2a3934;
+--shadow:none;--lift:0 18px 50px rgb(0 0 0/.55);color-scheme:dark}
